@@ -4,6 +4,9 @@ A responsive and modern **food delivery landing page** built using **HTML, CSS, 
 This project showcases a premium food service website with smooth scrolling, animations, pricing plans, testimonials, and a contact form.
 
 ---
+## 🌐 Live Demo
+
+https://roop96-dev.github.io/food-project-landing-page/
 
 ## 🔥 Features
 
